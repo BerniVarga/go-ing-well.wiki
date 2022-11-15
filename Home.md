@@ -1,1 +1,1 @@
-[Golang Links](https://github.com/BerniVarga/learning-material/wiki/Learning-material---Links) that I learnt from
+A set of [Golang links/material](https://github.com/BerniVarga/learning-material/wiki/Go-Links) that I learnt from
