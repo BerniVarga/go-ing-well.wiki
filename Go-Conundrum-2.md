@@ -1,5 +1,5 @@
 
-### What will be the last line printed out by the code below?
+# What will be the last line printed out by the code below?
 
 ```
 package main
@@ -35,10 +35,9 @@ D) doesn't run
 E) last number will be random  
 
 
-### Explanation. [Spoiler!]
+# Explanation. [Spoiler!]
 
-The correct answer here is `0`.
-This is, because the [defer function](https://go.dev/ref/spec#Defer_statements) evaluates the value of its parameters at the function call, even though it only gets invoked after the function returns!
+The [defer function](https://go.dev/ref/spec#Defer_statements) evaluates the value of its parameters at the function call, even though it only gets invoked after the function returns! This is why the correct answer to the question is `0`.
 If we don’t pass in the `i` as a parameter then we’ll actually print out the latest value of `i` - which is random. (More on that below.)
 By passing in the address of the error variable, even if its value has changed since the defers declaration, we’re good when defer executes.
 
