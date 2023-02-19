@@ -46,4 +46,7 @@ You might enjoy it and learn something new.
 
 ### Advanced/personal favourites.
 * 4 part series on Language Mechanics from Ardanlabs/Bill Kennedy: https://www.ardanlabs.com/blog/2017/05/language-mechanics-on-stacks-and-pointers.html 
+* [Go Experience Reports](https://github.com/golang/go/wiki/experiencereports) - complain here or see what others are suggesting!
 * Which router/packages should you use? https://www.alexedwards.net/blog/which-go-router-should-i-use
+
+
