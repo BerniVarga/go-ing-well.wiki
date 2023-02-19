@@ -1,4 +1,4 @@
-A set of [Golang links/material](/wiki/Go-Links) that I learnt from and my [why](/wiki/My-Why%3F)s.
+A set of [Golang links/material](wiki/Go-Links) that I learnt from and my [why](/wiki/My-Why%3F)s.
 
 A love riddles!
 Here's a few I made for Go:
