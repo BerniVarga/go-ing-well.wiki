@@ -10,7 +10,7 @@ Beginner:
 * Debugging in Go
 
 Intermediate:
-* Context.Context - perhaps Dave Cheney's [Context isn't for cancellation](https://dave.cheney.net/2017/08/20/context-isnt-for-cancellation)
+* Context.Context - perhaps Dave Cheney's [Context isn't for cancellation](https://dave.cheney.net/2017/08/20/context-isnt-for-cancellation), or the early [Context](https://go.dev/blog/context) go/blog post 
 * Go Generics - there's lots out there, but perhaps the go/blog [Introduction to generics](https://go.dev/blog/intro-generics)
 * Go Concurrency (Mutexes, Goroutines, Channels, Atomic. Best practices) - again, lots of material. I am a Bill Kennedy fun, so suggest looking around in his content.
 
