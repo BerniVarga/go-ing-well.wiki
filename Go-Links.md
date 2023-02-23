@@ -8,6 +8,7 @@
 * How to write code: https://go.dev/doc/code - short intro
 * [Effective GO](https://go.dev/doc/effective_go) - a personal favourite with lots of best practice tips
 * [Code review comments](https://github.com/golang/go/wiki/CodeReviewComments) - code review ideas, will make you think about ways of coding; i find it as a good tool why developing my personal choice or opinion on how to go about writing code
+* [Go Style Guide](https://google.github.io/styleguide/go/guide) - Go Style Guide at Google
 
 ### Packages.
 * https://pkg.go.dev/std - standard library packages (check the source code too)
